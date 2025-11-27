@@ -11,6 +11,7 @@ public class day1 {
         map.put(2, "Mango");
         map.put(3, "Banana");
         map.put(4, "Grapes");
+        map.put(5, "Pineapple");
 
         System.out.println("ConcurrentHashMap: " + map);
 
