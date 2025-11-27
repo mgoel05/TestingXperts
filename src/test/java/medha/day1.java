@@ -13,7 +13,7 @@ public class day1 {
         map.put(4, "Grapes");
         map.put(5, "Pineapple");
         map.put(6, "Orange");
-
+        map.put(7, "Strawberry");
         System.out.println("ConcurrentHashMap: " + map);
 
         map.put(2, "Orange"); // Update value for key 2
